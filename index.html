@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Landing Page</title>
+  <style>
+   body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 100px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(-45deg, #1a2a6c, #b21f1f, #fdbb2d, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Animation Keyframes */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+    .container {
+      background: #fff;
+      color: #000;
+      padding: 50px;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 90%;
+    }
+    .container h1,
+    .container h2 {
+      color: #000;
+    }
+    h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+    h2 {
+      font-size: 22px;
+      margin-bottom: 30px;
+      font-weight: normal;
+    }
+    .form-wrapper {
+      margin-top: 20px;
+    }
+    .form-wrapper button {
+      padding: 15px 30px;
+      font-size: 20px;
+      background: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: background 0.3s ease;
+    }
+    .form-wrapper button:hover {
+      background: #218838;
+    }
+    footer {
+      margin-top: 350px;
+      font-size: 14px;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+      margin: 0 10px;
+    }
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 28px;
+      }
+      h2 {
+        font-size: 18px;
+      }
+    }
+
+    /* Popup styles */
+    .popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+    .popup-content {
+      background: white;
+      color: #000;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    }
+    .popup-content h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .popup-content input[type="email"] {
+      padding: 12px;
+      width: 90%;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .popup-content button {
+      padding: 14px 30px;
+      font-size: 18px;
+      background: #007BFF;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .popup-content button:hover {
+      background: #0056b3;
+    }
+.popup-content input.submit {
+  padding: 16px 40px;
+  font-size: 20px;
+  background: linear-gradient(135deg, #28a745, #218838);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.popup-content input.submit:hover {
+  background: linear-gradient(135deg, #218838, #28a745);
+  transform: scale(1.05);
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>FREE: 365 Traffic Boosters
+</h1>
+    <h2>100% FREE Download - Discover A Proven And Effective Traffic Method For Every Day Of The Year!</h2>
+    <div class="form-wrapper">
+      <button onclick="document.getElementById('popup').style.display='flex'">GET INSTANT FREE ACCESS</button>
+    </div>
+  </div>
+
+  <!-- Popup box -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h3>Enter Your BEST Email For FREE Access</h3>
+      <form method="post" class="af-form-wrapper" accept-charset="UTF-8" action="https://www.aweber.com/scripts/addlead.pl"  >
+<div style="display: none;">
+<input type="hidden" name="meta_web_form_id" value="508602390" />
+<input type="hidden" name="meta_split_id" value="" />
+<input type="hidden" name="listname" value="awlist6884412" />
+<input type="hidden" name="redirect" value="https://reliable-robert.com/rob/YouTube-Traffic-Mastery/download.html" id="redirect_4e9819b9617f2843705b1733715205b0" />
+<input type="hidden" name="meta_redirect_onlist" value="https://reliable-robert.com/rob/YouTube-Traffic-Mastery/download.html" />
+<input type="hidden" name="meta_adtracking" value="10checklistreportsex" />
+<input type="hidden" name="meta_message" value="1" />
+<input type="hidden" name="meta_required" value="email" />
+
+<input type="hidden" name="meta_tooltip" value="" />
+</div>
+<div id="af-form-70122364" class="af-form"><div id="af-body-70122364" class="af-body af-standards">
+<div class="af-element">
+<label class="previewLabel" for="awf_field-118058911">Email:</label>
+<div class="af-textWrap"><input class="text" id="awf_field-118058911" type="email" name="email" value="" tabindex="500" onfocus=" if (this.value == '') { this.value = ''; }" onblur="if (this.value == '') { this.value='';}" />
+</div><div class="af-clear"></div>
+</div><div class="af-element buttonContainer">
+<input name="submit" class="submit" type="submit" value="Get Instant FREE Access" tabindex="501" />
+<div class="af-clear"></div>
+</div>
+</div>
+</div>
+<div style="display: none;"><img src="https://forms.aweber.com/form/displays.htm?id=7AyMTEzMbCw=" alt="" /></div>
+</form>
+
+
+    </div>
+  </div>
+
+  <footer>
+     <a href="legal.html">Legal Pages</a>
+  </footer>
+
+  <script>
+    // Close popup on click outside
+    window.onclick = function(event) {
+      const popup = document.getElementById('popup');
+      if (event.target === popup) {
+        popup.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
